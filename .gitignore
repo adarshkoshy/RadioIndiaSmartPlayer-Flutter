@@ -1,0 +1,27 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+build/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Android Studio
+.gradle/
+local.properties
+captures/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Symbolication / obfuscation
+app.*.symbols
+app.*.map.json
+
+# Release signing — never commit keystores or their passwords
+android/keystore.properties
+*.keystore
