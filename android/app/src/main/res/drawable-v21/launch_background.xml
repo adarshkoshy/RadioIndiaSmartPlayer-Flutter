@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Splash: warm studio canvas (matches the in-app light theme background) -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <color android:color="#FAF7F2" />
+    </item>
+</layer-list>

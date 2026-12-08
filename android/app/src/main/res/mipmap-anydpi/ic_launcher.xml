@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launcher icon for API 21-25 (pre-adaptive-icon): the background with the
+     foreground inset, so the glyph sits inside the launcher-safe area. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/ic_launcher_background" />
+    <item
+        android:drawable="@drawable/ic_launcher_foreground"
+        android:inset="20%" />
+</layer-list>
