@@ -1,26 +1,26 @@
-name: radioindia_smartplayer
-version: 3.4.0
+name: radio_india_smart_player
+description: "Radio India Smart Player — Flutter port. Hidden-WebView catalog reader, native playback, equalizer, favourites, regions."
+publish_to: "none"
+version: 3.4.0+17
 
 environment:
-  sdk: '>=3.3.0 <4.0.0'
+  sdk: ">=3.4.0 <4.0.0"
 
 dependencies:
   flutter:
     sdk: flutter
-  http: ^1.2.0
   provider: ^6.1.2
-  shared_preferences: ^2.2.3
-  just_audio: ^0.9.39
-  audio_session: ^0.1.18
-  audio_service: ^0.18.15
-  rxdart: ^0.27.7
-  intl: ^0.19.0
-  url_launcher: ^6.3.0
-
-dev_dependencies:
-  flutter_test:
-    sdk: flutter
-  flutter_lints: ^4.0.0
+  flutter_inappwebview: ^6.1.5
+  just_audio: ^0.10.0
+  audio_service: ^0.18.17
+  audio_session: ^0.2.2
+  sqflite: ^2.3.3
+  path_provider: ^2.1.4
+  shared_preferences: ^2.3.2
+  pointycastle: ^3.9.1
+  http: ^1.2.2
+  file_picker: ^8.1.2
+  cached_network_image: ^3.4.1
 
 flutter:
   uses-material-design: true

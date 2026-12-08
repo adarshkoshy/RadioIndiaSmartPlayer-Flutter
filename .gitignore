@@ -1,27 +1,51 @@
-# Flutter/Dart
-.dart_tool/
-.packages
-build/
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
 
-# IntelliJ
-.idea/
+# IntelliJ related
 *.iml
-
-# Android Studio
-.gradle/
-local.properties
-captures/
+*.ipr
+*.iws
+.idea/
 
 # VS Code
 .vscode/
 
-# macOS
-.DS_Store
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
 
-# Symbolication / obfuscation
+# Symbolication related
 app.*.symbols
+
+# Obfuscation related
 app.*.map.json
+
+# Android Studio build artifacts
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Local configuration
+local.properties
 
 # Release signing — never commit keystores or their passwords
 android/keystore.properties
 *.keystore
+*.jks
