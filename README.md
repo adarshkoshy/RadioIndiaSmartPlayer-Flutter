@@ -50,6 +50,18 @@ flutter build apk --release
 If Gradle warns about a missing NDK, install it through Android Studio's SDK
 Manager; the `jni` glue used by the official Android plugins needs it.
 
+### CI — automatic APK builds
+
+Every push to `main` and every `v*` tag runs the
+[Build Android APK workflow](.github/workflows/build.yml). The finished APK
+is attached to the run under **Actions → Build Android APK → Artifacts**;
+tag builds also publish a GitHub Release with the APK.
+
+CI builds are signed with the release key when the four repository secrets
+are configured (`ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`,
+`ANDROID_KEY_ALIAS`, `ANDROID_KEY_PASSWORD`); otherwise they fall back to
+debug signing, which is fine for side-loading and testing.
+
 ### Release signing
 
 Signing reads from `android/keystore.properties` (gitignored — see the
