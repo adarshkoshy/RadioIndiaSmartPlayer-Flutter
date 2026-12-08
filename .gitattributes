@@ -1,0 +1,5 @@
+# Normalize line endings across platforms
+* text=auto
+
+# Dart is the primary language of this project
+*.dart linguist-language=Dart
