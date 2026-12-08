@@ -32,8 +32,8 @@ class WebCatalogParser {
   function collect(){
     var byUrl={},host=(location.hostname||'').toLowerCase();
     var isOnlineRadioFm=/(^|\\.)onlineradiofm\\.in\$/.test(host);
-    var links=isOnlineRadioFm?document.querySelectorAll('ul.stations aref], .stations aref]'):document.querySelectorAll('aref]');
-    if(isOnlineRadioFm&&(!links||links.length===0))links=document.querySelectorAll('aref]');
+    var links=isOnlineRadioFm?document.querySelectorAll('ul.stations a[href], .stations a[href]'):document.querySelectorAll('a[href]');
+    if(isOnlineRadioFm&&(!links||links.length===0))links=document.querySelectorAll('a[href]');
     for(var i=0;i<links.length;i++){
       var a=links[i],u=abs(a.getAttribute('href')||'');
       if(!u||u===pageUrl)continue;

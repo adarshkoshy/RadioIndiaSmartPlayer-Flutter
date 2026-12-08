@@ -167,7 +167,8 @@ class NowPlayingUiState {
     return '';
   }
 
-  bool get isVisible => displayTitle.isNotEmpty || mode != PlaybackMode.none;
+  bool get isVisible =>
+      displayTitle.isNotEmpty || mode != PlaybackMode.none;
 
   NowPlayingUiState copyWith({
     PlaybackMode? mode,
